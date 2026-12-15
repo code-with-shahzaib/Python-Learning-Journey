@@ -8,16 +8,16 @@
 
 age = int(input("Enter Your Age: "))
 
-if (age <= 0): # To ensure Non Zero and Positive Age only.
+if age <= 0: # To ensure Non Zero and Positive Age only.
     print("Please Enter a Valid Age.")
 
-elif (age < 13):
+elif age < 13:
     print("You are a Child.")
 
-elif (age >= 13) and (age <= 19):
+elif age <= 19:
     print("You are a Teenager.")
 
-elif (age >= 20) and (age <= 59):
+elif age <= 59:
     print("You are an Adult.")
 
 else:
