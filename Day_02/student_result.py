@@ -23,5 +23,3 @@ print(f"Student's Name: {student_name}")
 print(f"Your Total Marks are {total_marks} out of 300.")
 print(f"You Got the {percentage:.2f}% in recent Exams.")
 print(f"Is Pass: {(percentage >= 50 and eng_marks >= 40) and (maths_marks >= 40 and phy_marks >= 40)}") # Use this structure to check Result status because I don't have to use
-
-
